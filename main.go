@@ -1,8 +1,7 @@
 package main
 
-import "fmt"
+import "golangcourse/hello-world"
 
-func main(){
-	fmt.Println("hello golang hackers");
+func main() {
+    hello.HelloWorld()
 }
-
